@@ -1,0 +1,185 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #17191f;
+    color: #e5e7eb;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+
+
+
+body > div:first-child {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #f1f5f9;
+    letter-spacing: 2px;
+}
+
+
+
+
+form {
+    background-color: #22252d;
+    width: 100%;
+    max-width: 480px;
+    margin: 25px auto;
+    padding: 30px;
+    border: 1px solid #353943;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #00000030;
+}
+
+form p {
+    font-size: 21px;
+    color: #f1f5f9;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+form h3 {
+    font-size: 17px;
+    color: #a5b4fc;
+    margin-bottom: 20px;
+}
+
+
+
+
+#password-holder {
+    display: inline-block;
+    background-color: #17191f;
+    color: #93c5fd;
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid #414652;
+    word-break: break-all;
+}
+
+
+
+
+input[type="text"],
+input[type="number"] {
+    background-color: #17191f;
+    color: white;
+    border: 1px solid #414652;
+    padding: 11px;
+    border-radius: 7px;
+    margin: 10px 0;
+    outline: none;
+}
+
+input[type="text"] {
+    width: 100%;
+}
+
+input[type="number"] {
+    width: 85px;
+}
+
+input:focus {
+    border-color: #8295bd;
+}
+
+
+
+
+input[type="checkbox"] {
+    accent-color: #8295bd;
+    margin: 12px 6px;
+    cursor: pointer;
+}
+
+
+
+button {
+    background-color: #52658f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #657ba9;
+    transform: translateY(-2px);
+}
+
+
+
+
+#display-pass {
+    background-color: #22252d;
+    width: 100%;
+    max-width: 480px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 1px solid #353943;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #00000030;
+}
+
+#display-pass p {
+    background-color: #17191f;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border-left: 3px solid #8295bd;
+    color: #d1d5db;
+    word-break: break-all;
+}
+
+
+
+
+#Clear {
+    display: block;
+    margin: 25px auto;
+    background-color: #9b4b55;
+    color: white;
+}
+
+#Clear:hover {
+    background-color: #b65b65;
+}
+
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
