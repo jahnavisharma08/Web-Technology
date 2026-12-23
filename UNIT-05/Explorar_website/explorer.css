@@ -1,0 +1,38 @@
+
+body {
+    background-color: #222;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#btn-display {
+    background-color: #444;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#body div {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+#body h1,
+#body h2 {
+    color: #8ab4f8;
+    font-size: 20px;
+}
+
+#body p {
+    color: #ddd;
+    line-height: 1.5;
+}
