@@ -1,0 +1,148 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-image: url('https://images.squarespace-cdn.com/content/v1/58d6f8f646c3c4bebcacf90e/1775578705566-2J2X2QGRPYO45ZIRGE8U/Helly_hansen_HH-118389225_261_ss26_graeme_gaughan+15.jpg?format=300w');
+    background-size: contain;
+    height: 100vh;
+    width: 100%;
+}
+header{
+    /* background-color: black; */
+    height: 100px ;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav{
+    height: 80px;
+    width: 600px;
+    background-color: rgb(8, 14, 19);
+    color: rgb(236, 235, 227);
+    border-radius: 50px;
+}
+ul{ 
+    height: 60px;
+    color: rgb(129, 209, 209);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+
+}
+.hero{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.img-hero{
+    height: 300px;
+    width: 450px;
+    background-color: rgb(174, 201, 201);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 20px 10px rgb(23, 51, 51);
+    
+
+}
+.description-hero{
+    height: 300px;
+    width: 450px;
+    background-color: rgb(107, 172, 172);
+    margin-right: 100px;
+    box-shadow: 0 0 25px 5px rgb(8, 14, 19);
+    
+
+
+
+}
+.img-hero img {
+    height: 280px;
+    width: 230px;
+    
+}
+.description-hero p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+}
+.description-hero button {
+    height: 40px;
+    width: 110px;
+    background-color: rgb(23, 51, 51);
+    color: antiquewhite;
+    border-radius: 10px;
+    transition: border-radius 0.2 ease-in-out;
+    border: 2px solid black;
+
+}
+.description-hero button:hover {
+   background-color: rgb(40,79,79);
+    border-radius: 30px;
+    
+}
+.background-hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    box-shadow: inset 0px 0px 10px  5px rgb(23, 51, 51);
+    
+    
+
+    
+}
+.background-hero img{
+    height:400px;
+    width: 100%;
+    background-position: repeat;
+    margin: 0%;
+    margin-bottom: 0%;
+    z-index: -1;
+}
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    margin: 0%;
+    color: #050505;
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-shadow:  0 0 20px #153338, 0 0 20px #153338;
+    
+}
+.third {
+    display: flex;
+    
+}
+
+.outfit {
+    flex: 2;
+}
+
+.outfit img {
+    width: 100%;
+    display: block;
+}
+
+.outfit_break {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    background-color: #153338;
+}
+
+.outfit_break img {
+    width: 100%;
+    display: block;
+}

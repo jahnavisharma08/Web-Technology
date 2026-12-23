@@ -1,0 +1,56 @@
+body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(37, 136, 133);
+    
+   background-repeat: space;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 40%;
+    margin-top: 10px;
+    visibility: 100%;
+
+}
+.card{
+    height: 480;
+    width: 400px;
+    background-color: beige;
+    margin-left: 450px;
+    margin-top: 150px;
+    text-align: center;
+    border-radius: 20%;
+    border: 2px solid brown;
+    ;
+
+}
+h1{
+    color: rgb(248, 34, 34);
+}
+h5{ font-style: Anton;
+     color: #5e4e08;
+}
+button{
+    height: 20px;
+    color: rgb(177, 114, 235);
+    background-color: black;
+    border-radius: 30%;
+
+
+
+}
+input{
+    color: rgb(223, 130, 16);
+    height:20px ;
+    border-radius: 10px;
+
+}
+h4{
+    font-family: 'Times New Roman', Times, serif;
+    color: hsl(240, 40%, 21%);
+    height: 50px;
+}
+    
+
